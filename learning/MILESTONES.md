@@ -542,7 +542,7 @@ Every dependency names an earlier milestone. The records describe conceptual und
 
 **Central question:** How do finite reservoir occupations change what a finite serial chain can achieve at fixed contacts?
 
-**Understanding target:** Recover the full-bias current frontier from M29 and retain the open minimum-noise prefactor. At equal finite temperatures, derive the normalized transmission $`q=T h`$ from the signed-count formulas and isolate the Fano excess above $`\operatorname{csch}(a)`$. Explain why both the contact area and the thermal width constrain its average. Show how multiplying the shifted-root polynomial by $`1+x^2/K^2`$ tunes the physical bandwidth while preserving the inverse-square excess scale. Distinguish the asymptotic proof from the finite checks and state the jointly scaled regime in which the two bounds match.
+**Understanding target:** Recover the full-bias current frontier from M29 and retain the open minimum-noise prefactor. At equal finite temperatures, derive the normalized transmission $`q=T h`$ from the signed-count formulas and isolate the Fano excess above $`\mathrm{csch}(a)`$. Explain why both the contact area and the thermal width constrain its average. Show how multiplying the shifted-root polynomial by $`1+x^2/K^2`$ tunes the physical bandwidth while preserving the inverse-square excess scale. Distinguish the asymptotic proof from the finite checks and state the jointly scaled regime in which the two bounds match.
 
 **Dependencies:** M01, M14, M18, M24, M27, M29.
 

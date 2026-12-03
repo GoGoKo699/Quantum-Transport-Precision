@@ -33,7 +33,7 @@ This is a 50% increase in leading current over the Legendre construction at the 
 J_N^\star(f_N;\Gamma)\sim\frac{\Gamma}{\log(1/f_N)}.
 ```
 
-At finite bias and equal reservoir temperatures, write $`a=\beta(\mu_L-\mu_R)/2`$, where $`\beta`$ is the inverse temperature. If the Fano excess above $`\operatorname{csch}(a)`$ is at most $`\tanh(a/2)f_N`$, put $`\lambda=\log(1/f_N)`$. The [finite-bias frontier](science/finite_bias_frontier.md) is
+At finite bias and equal reservoir temperatures, write $`a=\beta(\mu_L-\mu_R)/2`$, where $`\beta`$ is the inverse temperature. If the Fano excess above $`\mathrm{csch}(a)`$ is at most $`\tanh(a/2)f_N`$, put $`\lambda=\log(1/f_N)`$. The [finite-bias frontier](science/finite_bias_frontier.md) is
 
 ```math
 J_N^\star \sim \min\left\{\frac{\Gamma}{\lambda},\frac{a-\lambda}{\pi\beta}\right\}.

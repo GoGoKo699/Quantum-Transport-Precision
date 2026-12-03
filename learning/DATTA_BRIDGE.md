@@ -373,7 +373,7 @@ At $`a=1/N`$, the universal size converse gives $`F=\Theta(N^{-2})`$ and this co
 Keep Datta's reservoir occupations on both sides of the scattering region, with a common inverse temperature $`\beta`$. Write $`a=\beta(\mu_L-\mu_R)/2`$ and divide the occupation difference by its maximum $`d_0=\tanh(a/2)`$. This gives a function $`h(E)`$ that peaks at one at the midpoint of the two chemical potentials. Let $`q(E)=T(E)h(E)`$. The [signed-count identity](../science/finite_bias_frontier.md#exact-normalized-noise-and-two-upper-bounds) writes the Fano excess above the inherited thermal floor, in units of $`d_0`$, as
 
 ```math
-\frac{F-\operatorname{csch}(a)}{d_0}=\frac{\int q(1-q)\,dE}{\int q\,dE}.
+\frac{F-\mathrm{csch}(a)}{d_0}=\frac{\int q(1-q)\,dE}{\int q\,dE}.
 ```
 
 The same averaging argument as at full bias applies because $`q\le T`$. There is now a second restriction because $`1-q\ge1-h`$. A very small excess leaves little current outside the energies where the reservoirs are close to fully occupied and empty. At a normalized ceiling $`f_N`$, put $`\lambda=\log(1/f_N)`$. In the proved scaling, the useful halfwidth is $`(a-\lambda)/\beta`$, while the contact permits a halfwidth of leading order $`\pi\Gamma/\lambda`$.

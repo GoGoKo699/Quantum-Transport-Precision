@@ -73,7 +73,7 @@ For full source and empty drain, elementary integration of this transmission giv
 =\frac{1}{2N}.
 ```
 
-Thus an explicit finite-chain route to nearly rectangular transmission, and its $`N^{-1}`$ Fano-factor scaling, are established precedents. The present result identifies the optimal exponent over the entire serial-chain class and evaluates a different inherited filter family. It does not introduce the use of classical filter profiles in quantum transport. Their Eq. (2) gives $`F\ge \operatorname{csch}(\beta\Delta\mu/2)`$ at equal reservoir temperatures. At fixed physical endpoint rate, their Butterworth profile has bandwidth of order $`\Gamma/N`$, as follows from Eq. (24) with the rate convention of the [model](../science/model.md).
+Thus an explicit finite-chain route to nearly rectangular transmission, and its $`N^{-1}`$ Fano-factor scaling, are established precedents. The present result identifies the optimal exponent over the entire serial-chain class and evaluates a different inherited filter family. It does not introduce the use of classical filter profiles in quantum transport. Their Eq. (2) gives $`F\ge \mathrm{csch}(\beta\Delta\mu/2)`$ at equal reservoir temperatures. At fixed physical endpoint rate, their Butterworth profile has bandwidth of order $`\Gamma/N`$, as follows from Eq. (24) with the rate convention of the [model](../science/model.md).
 
 ## Finite bias comparisons
 

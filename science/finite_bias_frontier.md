@@ -8,7 +8,7 @@ Take an exactly `N`-site connected noninteracting serial chain with equal energy
 a=\beta\Delta\mu/2,\qquad d_0=\tanh(a/2),\qquad f=f_N,\qquad \lambda=\log(1/f).
 ```
 
-Maximize average current $`J`$ subject to the absolute Fano ceiling $`F\le \operatorname{csch}(a)+d_0 f`$. Let $`f_N\to0`$ with $`f_N\ge C/N^2`$ for a sufficiently large absolute $`C`$, $`a_N/\lambda_N\to A\in(1,\infty)`$, and $`\beta_N\Gamma/\lambda_N^2\to B\in(0,\infty)`$. The leading current is
+Maximize average current $`J`$ subject to the absolute Fano ceiling $`F\le \mathrm{csch}(a)+d_0 f`$. Let $`f_N\to0`$ with $`f_N\ge C/N^2`$ for a sufficiently large absolute $`C`$, $`a_N/\lambda_N\to A\in(1,\infty)`$, and $`\beta_N\Gamma/\lambda_N^2\to B\in(0,\infty)`$. The leading current is
 
 ```math
 J_N^*\sim \min\left\{\frac{\Gamma}{\lambda},\frac{a-\lambda}{\pi\beta}\right\}.
@@ -29,15 +29,15 @@ The Landauer signed-count formulas are $`2\pi J=\int Td`$ and $`2\pi V=\int[T g-
 
 ```math
 J=\frac{d_0}{2\pi}\int q,\qquad
-F=\operatorname{csch}(a)+d_0\frac{\int q(1-q)}{\int q}.
+F=\mathrm{csch}(a)+d_0\frac{\int q(1-q)}{\int q}.
 ```
 
-This uses $`\coth a-d_0=\operatorname{csch}(a)`$. The [reflection sum rule](contact_rate.md#exact-reflection-integral-and-the-asymmetric-bound) gives $`\int-\log(1-T)\le2\pi\Gamma`$. Since $`0<q\le T`$, the same upper bound holds for $`\int-\log(1-q)`$. Jensen for the decreasing convex function $`x\mapsto-\log(x)/(1-x)`$ with measure $`q\,dE/\int q`$ gives $`J\le d_0\Gamma(1-f)/\log(1/f)`$.
+This uses $`\coth a-d_0=\mathrm{csch}(a)`$. The [reflection sum rule](contact_rate.md#exact-reflection-integral-and-the-asymmetric-bound) gives $`\int-\log(1-T)\le2\pi\Gamma`$. Since $`0<q\le T`$, the same upper bound holds for $`\int-\log(1-q)`$. Jensen for the decreasing convex function $`x\mapsto-\log(x)/(1-x)`$ with measure $`q\,dE/\int q`$ gives $`J\le d_0\Gamma(1-f)/\log(1/f)`$.
 
 For the thermal bound, use $`1-q\ge 1-h=(\cosh z-1)/(\cosh a+\cosh z)`$. Set $`t=f\exp(\sqrt\lambda)`$. The region $`1-h>t`$ contributes at most $`f/t=\exp(-\sqrt\lambda)`$ of the total current, by the ceiling on $`\int q(1-q)`$. The other region is an interval with halfwidth
 
 ```math
-\beta^{-1}\operatorname{arcosh}\!\left(\frac{1+t\cosh a}{1-t}\right)=\beta^{-1}(a-\lambda+\sqrt\lambda+o(1)) .
+\beta^{-1}\mathrm{arcosh}\!\left(\frac{1+t\cosh a}{1-t}\right)=\beta^{-1}(a-\lambda+\sqrt\lambda+o(1)) .
 ```
 
 The equality follows from $`a-\lambda\sim(A-1)\lambda`$, so the argument of the inverse hyperbolic cosine diverges and $`t`$ tends to zero. Since $`q\le1`$, $`J`$ is at most $`d_0`$ times this halfwidth divided by $`\pi(1-f/t)`$. This proves the second asymptotic upper bound, uniformly over chains.
