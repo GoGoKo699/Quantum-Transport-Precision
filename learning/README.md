@@ -16,6 +16,8 @@ The resonance is perfectly transmitting at its center, yet the current samples t
 
 A longer coherent chain can make its transmission closer to a broad, nearly ideal passband. The first part of the project shows that the best Fano factor scales as $`N^{-2}`$ and realizes that order with a Legendre filter. The second part asks how much current a chain can carry at a given noise ceiling and fixed contacts. A shifted Chebyshev filter matches the upper bound to leading order. At the inverse-square noise scale, it raises the leading current from $`\Gamma/(3\log N)`$ to $`\Gamma/(2\log N)`$.
 
+When both reservoirs have the same nonzero temperature, their Fermi occupations narrow the energy range available for precise transmission. The [finite-bias bridge](DATTA_BRIDGE.md#finite-bias) shows how the current-weighted noise identity separates that thermal restriction from the contact constraint and how a second pair of reflection zeros fits the bandwidth.
+
 ## Two phases, one connected account
 
 The [milestone map](MILESTONES.md) contains exactly 30 project-defined understanding targets. Each record states its central question, target, earlier dependencies, role in the argument, conceptual connection, and source pointers.
@@ -23,7 +25,7 @@ The [milestone map](MILESTONES.md) contains exactly 30 project-defined understan
 | Phase | Milestones | What becomes connected |
 |---|---|---|
 | Background and preliminaries | [M01](MILESTONES.md#m01)–[M14](MILESTONES.md#m14) | Particle counting, the serial Hamiltonian, reservoirs, transmission and noise, polynomial bounds, and physical synthesis |
-| Narrative and innovation | [M15](MILESTONES.md#m15)–[M30](MILESTONES.md#m30) | The universal size converse, the Legendre construction, exact chain synthesis, and the optimal leading current at a given noise ceiling |
+| Narrative and innovation | [M15](MILESTONES.md#m15)–[M30](MILESTONES.md#m30) | The universal size converse, the Legendre construction, exact chain synthesis, and the full- and finite-bias current frontiers |
 
 The closing milestone in each phase assembles the preceding local ideas. Dependencies are explicit so a reader can revisit the prerequisite that explains a difficult step.
 
@@ -35,6 +37,7 @@ The closing milestone in each phase assembles the preceding local ideas. Depende
 | Follow the whole conceptual argument | [30 milestones](MILESTONES.md) | [Scientific reading map](../science/README.md) |
 | Read the proofs directly | [Scientific reading map](../science/README.md) | The topic pages linked there |
 | See how the contact ceiling is attained | [Milestones M25–M30](MILESTONES.md#m25) | [Fixed-contact frontier](../science/fixed_contact_frontier.md) |
+| Follow the two finite-bias constraints | [Milestone M30](MILESTONES.md#m30) | [Finite-bias frontier](../science/finite_bias_frontier.md) |
 | Understand what comes from earlier work | [Related work](../references/RELATED_WORK.md) | [Bibliography](../references/references.bib) |
 | Inspect finite realizations and counting checks | [Verification guide](../verification/README.md) | The recorded data and reproducible calculations |
 

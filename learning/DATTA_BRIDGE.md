@@ -366,8 +366,22 @@ Given a vanishing ceiling $`f_N\ge C/N^2`$, choose $`a`$ to be a sufficiently sm
 
 At $`a=1/N`$, the universal size converse gives $`F=\Theta(N^{-2})`$ and this construction gives $`J\sim\Gamma/(2\log N)`$, compared with the Legendre family's $`\Gamma/(3\log N)`$. The exact minimum-noise prefactor remains open.
 
-## 11. How the bridge fits the milestone map
+<a id="finite-bias"></a>
 
-The [background milestones M01–M14](MILESTONES.md#m01) connect the physical objects, transmission and counting conventions, and the polynomial, Cayley, and Krylov tools to the integrated model. The [research narrative M15–M30](MILESTONES.md#m15) follows the universal noise bound, exact endpoint realization, Legendre baseline, and shifted-root construction. Its last milestones explain how a noise ceiling determines the best leading current under the fixed-contact budget.
+## 11. Finite bias narrows the transmission window
 
-The results concern connected noninteracting serial chains, flat contacts, exactly full and empty occupations, and the long-time counting limit at each finite size. Finite bias, interacting devices, general networks, and size-dependent observation times require different analyses.
+Keep Datta's reservoir occupations on both sides of the scattering region, with a common inverse temperature $`\beta`$. Write $`a=\beta(\mu_L-\mu_R)/2`$ and divide the occupation difference by its maximum $`d_0=\tanh(a/2)`$. This gives a function $`h(E)`$ that peaks at one at the midpoint of the two chemical potentials. Let $`q(E)=T(E)h(E)`$. The [signed-count identity](../science/finite_bias_frontier.md#exact-normalized-noise-and-two-upper-bounds) writes the Fano excess above the inherited thermal floor, in units of $`d_0`$, as
+
+```math
+\frac{F-\mathrm{csch}(a)}{d_0}=\frac{\int q(1-q)\,dE}{\int q\,dE}.
+```
+
+The same averaging argument as at full bias applies because $`q\le T`$. There is now a second restriction because $`1-q\ge1-h`$. A very small excess leaves little current outside the energies where the reservoirs are close to fully occupied and empty. At a normalized ceiling $`f_N`$, put $`\lambda=\log(1/f_N)`$. In the proved scaling, the useful halfwidth is $`(a-\lambda)/\beta`$, while the contact permits a halfwidth of leading order $`\pi\Gamma/\lambda`$.
+
+The smaller width controls current. To see how two reflection zeros tune it, start with the degree-$`N-2`$ shifted Chebyshev polynomial and multiply by $`1+x^2/K^2`$ with $`K\ge1`$. This factor lies between one and two across the normalized passband. Its zeros $`\pm iK`$ add $`2K`$ to the unscaled physical contact rate. The common rescaling to the target contact rate narrows the physical band and preserves the small in-band reflection. The [finite-bias proof](../science/finite_bias_frontier.md#a-chain-attaining-both-branches) tracks both the added zeros and the remaining reflection area.
+
+## 12. How the bridge fits the milestone map
+
+The [background milestones M01–M14](MILESTONES.md#m01) connect the physical objects, transmission and counting conventions, and the polynomial, Cayley, and Krylov tools to the integrated model. The [research narrative M15–M30](MILESTONES.md#m15) follows the universal noise bound, exact endpoint realization, Legendre baseline, and shifted-root construction. Its last milestones explain how a noise ceiling determines the best leading current under the fixed-contact budget and how a finite thermal window can narrow the optimal bandwidth.
+
+The results concern connected noninteracting serial chains with flat contacts and the long-time counting limit at each finite size. The full-bias and equal-temperature finite-bias results have distinct occupation assumptions. Interacting devices, general networks, and size-dependent observation times require separate analysis.

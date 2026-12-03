@@ -26,7 +26,7 @@ A filled source couples only to site 1, and an empty drain only to site $`N`$. T
 -\tfrac12\{L^\dagger L,\rho\}.
 ```
 
-The occupations are exactly one and zero over the entire energy axis. This is an ideal reservoir model; a finite chemical-potential window introduces different occupation factors into both current and noise. There is no internal dephasing, interaction, bypass, side branch, or extra terminal.
+The occupations are exactly one and zero over the entire energy axis. This is an ideal reservoir model; a finite chemical-potential window introduces different occupation factors into both current and noise. The [equal-temperature finite-bias analysis](finite_bias_frontier.md) uses the same retarded scattering convention and changes the counting weights. There is no internal dephasing, interaction, bypass, side branch, or extra terminal.
 
 For $`N=1`$, both reservoirs couple to the same orbital and both damping contributions are retained. A disconnected chain or a vanishing contact has zero transmitted current and an undefined current-normalized Fano factor, so it is excluded.
 

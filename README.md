@@ -2,9 +2,9 @@
 
 **How quietly can a finite coherent chain transmit particles, and what output rate can it sustain?**
 
-This project studies a noninteracting chain of $`N`$ orbitals between a completely filled source and an empty drain, with energy-independent contacts. The long-time Fano factor $`F`$ measures particle-count variance divided by mean count; $`J`$ is the mean current.
+This project studies a noninteracting chain of $`N`$ orbitals between two reservoirs with energy-independent endpoint contacts. The long-time Fano factor $`F`$ is the long-time variance-to-mean ratio of transmitted particle counts, and $`J`$ is the mean current.
 
-The best possible noise scaling for this serial geometry is
+With a full source and an empty drain, the best possible noise scaling is
 
 ```math
 F_N^\star=\Theta(N^{-2}).
@@ -33,6 +33,14 @@ This is a 50% increase in leading current over the Legendre construction at the 
 J_N^\star(f_N;\Gamma)\sim\frac{\Gamma}{\log(1/f_N)}.
 ```
 
+At finite bias and equal reservoir temperatures, write $`a=\beta(\mu_L-\mu_R)/2`$, where $`\beta`$ is the inverse temperature. If the Fano excess above $`\mathrm{csch}(a)`$ is at most $`\tanh(a/2)f_N`$, put $`\lambda=\log(1/f_N)`$. The [finite-bias frontier](science/finite_bias_frontier.md) is
+
+```math
+J_N^\star \sim \min\left\{\frac{\Gamma}{\lambda},\frac{a-\lambda}{\pi\beta}\right\}.
+```
+
+This holds for $`f_N\to0`$ with $`f_N\ge C/N^2`$, $`a/\lambda`$ tending to a constant greater than one, and $`\beta\Gamma/\lambda^2`$ tending to a positive finite constant. An explicit chain adds two complex reflection zeros to fit the thermally usable bandwidth at the same contact rate.
+
 ![Finite-size noise and contact-limited current](science/figures/precision_throughput.svg)
 
 *Legendre baseline. Left, finite-size Fano factors alongside the Butterworth benchmark and size bounds. Right, the Legendre current and its contact bound. The shifted-root construction closes the leading-current gap visible in the right panel.*
@@ -51,6 +59,7 @@ Start with the [model and exact claims](science/model.md), or use the [scientifi
 | Does the transmission correspond to exactly $`N`$ physical sites? | [Spectral-factor and Jacobi realization](science/realization.md) |
 | How do endpoint rates constrain current at a given noise level? | [Contact-rate theorem](science/contact_rate.md) |
 | Which chains attain the leading current at a prescribed noise ceiling? | [Fixed-contact current frontier](science/fixed_contact_frontier.md) |
+| How do finite bias and temperature change the current ceiling? | [Finite-bias frontier](science/finite_bias_frontier.md) |
 | What changes when bandwidth or contact strength is held fixed? | [Physical interpretation](science/interpretation.md) |
 | Which results and techniques are inherited? | [Related work](references/RELATED_WORK.md) and [bibliography](references/references.bib) |
 | How can the finite checks and figure be reproduced? | [Verification guide](verification/README.md) |
@@ -73,11 +82,11 @@ python3 -m venv .venv
 .venv/bin/python verification/run_all.py
 ```
 
-The calculations compare polynomial transmission with explicitly synthesized chains, evaluate the full-line current, noise and matching area, and independently obtain current and noise from the full fermionic Lindblad generator for small systems. The [verification guide](verification/README.md) gives the commands, recorded outputs, and the scope of each check.
+The calculations compare polynomial transmission with explicitly synthesized chains, evaluate the full-line current, noise and matching area at full and finite bias, and independently obtain full-bias current and noise from the full fermionic Lindblad generator for small systems. The [verification guide](verification/README.md) gives the commands, recorded outputs, and the scope of each check.
 
 ## Scope
 
-$`N`$ counts serial orbitals, while the many-body Hilbert-space dimension is $`2^N`$. The size proof uses the chain's constant transmission numerator. It does not establish the same law for general graphs, structured reservoirs, interactions, finite bias, or nonzero-temperature occupation profiles.
+$`N`$ counts serial orbitals, while the many-body Hilbert-space dimension is $`2^N`$. The size proof uses the serial chain's constant transmission numerator and full-bias occupations. The finite-bias theorem uses equal-temperature Fermi reservoirs and the joint scaling stated above. General graphs, structured reservoirs and interactions require separate analysis.
 
 The long-time limit is taken at each finite size. The results do not determine an individual waiting-time variance or a size-uniform transient crossover time. Contact rates are charged explicitly; bounds on hopping amplitudes and control errors are not part of the optimization.
 

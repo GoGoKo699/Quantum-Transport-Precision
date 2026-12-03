@@ -119,9 +119,12 @@ def frontier_integrals(n: int, amplitude: float, *, epsabs: float = 2e-12,
     }
 
 
-def synthesize_frontier_chain(n: int, amplitude: float, *, dps: int = 90) -> dict:
-    """Build the exact-degree real-root polynomial and realize it as a chain."""
+def synthesize_frontier_chain(n: int, amplitude: float, *,
+                              imaginary_root: float | None = None, dps: int = 90) -> dict:
+    """Realize the shifted filter, optionally adding reflection roots at ±iK."""
     reflection_roots(n, amplitude)
+    if imaginary_root is not None and imaginary_root < 1:
+        raise ValueError("the added root magnitude must be at least one")
     with mp.workdps(dps):
         a = mp.mpf(amplitude)
         r = mp.cos(mp.pi / (2 * n))
@@ -142,6 +145,12 @@ def synthesize_frontier_chain(n: int, amplitude: float, *, dps: int = 90) -> dic
         if n % 2:
             coefficients = [mp.mpf(0), *coefficients]
         p = [a * 2 ** (n - 1) * value for value in coefficients]
+        if imaginary_root is not None:
+            inverse_square = 1 / mp.mpf(imaginary_root)**2
+            augmented = p + [mp.mpf(0), mp.mpf(0)]
+            for index, coefficient in enumerate(p):
+                augmented[index + 2] += inverse_square * coefficient
+            p = augmented
         seed_polynomial = np.array(p, dtype=complex)
         seed_polynomial[0] -= 1j
         seeds = np.polynomial.polynomial.polyroots(seed_polynomial)

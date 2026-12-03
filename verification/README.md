@@ -25,6 +25,7 @@ The last command recomputes the numerical checks, compares the current and noise
 | Direct Green-function integration | [check_filters.py](check_filters.py) | $`N=1,4,16`$ | Integrated physical transmission agrees with the target polynomial integrals |
 | Refined quadrature | [check_filters.py](check_filters.py) | $`N=32,128`$ | Stability when tightening tolerances in the narrow edge layer |
 | Fixed-contact frontier | [check_frontier.py](check_frontier.py) | Two noise budgets through $`N=512`$, twelve physical chains | Full-line current, noise and matching area for shifted Chebyshev roots, with independent Green-function integration at unit physical contact rate |
+| Finite-bias frontier | [check_finite_bias.py](check_finite_bias.py) | Three reservoir scalings through $`N=8192`$ and physical chains at $`N=10,11`$ | Both finite current bounds, target Fano excess, complex-root contact calibration, and direct signed counting with Green transmission |
 | Full fermionic counting dynamics | [check_counting.py](check_counting.py) | Eight cases with $`1\leq N\leq4`$ | Lindblad current and noise agree with scattering integrals and covariance current |
 | Figure reproduction | [plot_results.py](plot_results.py) | Committed quadrature rows | The displayed curves follow the stored data and stated analytical formulas |
 
@@ -106,12 +107,27 @@ The analytical proofs establish the inverse-square order and logarithmic rate co
 
 The current columns use the stated noise ceilings and approach one according to the analytical result. Quadrature is repeated with tighter tolerances at $`N=128,512`$. For both amplitudes and $`N=4,5,8,9,12,13`$, the independent spectral-factor realization gives exactly $`N`$ sites with equal contacts. The matching-area rate and physical rates agree within $`9\times10^{-16}`$. After rescaling to unit physical contact rate, the integrated Green-function current and Fano factor each agree with the filter prediction within $`3\times10^{-16}`$ in this run.
 
+## Finite-bias frontier
+
+[check_finite_bias.py](check_finite_bias.py) uses the same shifted Chebyshev profile and keeps both physical rates at one. At each size it sets $`f_N=64/N^2`$, $`a=2\lambda`$ and $`\beta=B\lambda^2`$. The three values of $`B`$ give the contact branch, crossover and thermal branch. The script checks the exact finite contact and thermal converses and refines both the in-band quadrature and the exterior cutoff.
+
+| $`B`$ | $`J/J_{\mathrm{leading}}`$ at $`N=128`$ | $`J/J_{\mathrm{leading}}`$ at $`N=8192`$ | Fano excess / ceiling at $`N=8192`$ |
+|---:|---:|---:|---:|
+| 0.12 | 0.3194 | 0.5413 | 0.0534 |
+| $`1/\pi`$ | 0.3194 | 0.5413 | 0.0536 |
+| 0.65 | 0.6521 | 0.9000 | 0.0745 |
+
+These finite cases use a conservative ripple and a pointwise thermal margin. The fixed additive corrections to the raw contact rate decay in relative size as $`1/\lambda`$. The [asymptotic construction](../science/finite_bias_frontier.md#a-chain-attaining-both-branches) supplies the leading current.
+
+For the two small chains, the independent spectral-factor synthesis includes the complex root pair and checks equal contacts against the exact reflection-area formula. Direct integration of positive and negative particle-count events using the physical Green function agrees with the normalized current and Fano expressions within $`2\times10^{-16}`$ on this run.
+
 ## Individual commands and result regeneration
 
 ```bash
 .venv/bin/python verification/check_filters.py
 .venv/bin/python verification/check_counting.py
 .venv/bin/python verification/check_frontier.py
+.venv/bin/python verification/check_finite_bias.py
 .venv/bin/python verification/plot_results.py
 ```
 
@@ -126,4 +142,4 @@ To deliberately regenerate the numerical records after reviewing a scientific or
 .venv/bin/python verification/run_all.py
 ```
 
-The complete check also verifies the stored observables against newly computed values. Basic source checks do not certify hosted mathematical rendering. The numerical suite does not prove the theorems, test finite-temperature or interacting extensions, establish a transient crossover law, or certify physical robustness against control errors.
+The complete check also verifies the stored observables against newly computed values. Basic source checks do not certify hosted mathematical rendering. The numerical suite does not prove the theorems, test unequal-temperature or interacting extensions, establish a transient crossover law, or certify physical robustness against control errors.
