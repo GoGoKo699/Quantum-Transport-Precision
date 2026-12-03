@@ -32,7 +32,7 @@ J=\frac{d_0}{2\pi}\int q,\qquad
 F=\mathrm{csch}(a)+d_0\frac{\int q(1-q)}{\int q}.
 ```
 
-This uses $`\coth a-d_0=\mathrm{csch}(a)`$. The [reflection sum rule](contact_rate.md#exact-reflection-integral-and-the-asymmetric-bound) gives $`\int-\log(1-T)\le2\pi\Gamma`$. Since $`0<q\le T`$, the same upper bound holds for $`\int-\log(1-q)`$. Jensen for the decreasing convex function $`x\mapsto-\log(x)/(1-x)`$ with measure $`q\,dE/\int q`$ gives $`J\le d_0\Gamma(1-f)/\log(1/f)`$.
+This uses $`\coth a-d_0=\mathrm{csch}(a)`$. The [reflection sum rule](contact_rate.md#exact-reflection-integral-and-the-asymmetric-bound) gives $`\int-\log(1-T)\le2\pi\Gamma`$. Since $`0\lt q\le T`$, the same upper bound holds for $`\int-\log(1-q)`$. Jensen for the decreasing convex function $`x\mapsto-\log(x)/(1-x)`$ with measure $`q\,dE/\int q`$ gives $`J\le d_0\Gamma(1-f)/\log(1/f)`$.
 
 For the thermal bound, use $`1-q\ge 1-h=(\cosh z-1)/(\cosh a+\cosh z)`$. Set $`t=f\exp(\sqrt\lambda)`$. The region $`1-h>t`$ contributes at most $`f/t=\exp(-\sqrt\lambda)`$ of the total current, by the ceiling on $`\int q(1-q)`$. The other region is an interval with halfwidth
 
@@ -47,9 +47,11 @@ The equality follows from $`a-\lambda\sim(A-1)\lambda`$, so the argument of the 
 Let $`n=N-2`$ and use the [shifted-root Chebyshev polynomial](fixed_contact_frontier.md#2-move-just-the-outer-reflection-zeros) $`p=p_{n,b}`$ of degree $`n`$ with ripple amplitude $`b=\kappa\sqrt f`$, where $`\kappa>0`$ is an absolute small constant. Choose $`C`$ large enough that $`b\ge1/n`$ for sufficiently large $`N`$. The [full-line estimates](fixed_contact_frontier.md#3-bound-the-noise-on-the-whole-energy-axis) on the dimensionless energy $`x`$ are
 
 ```math
-\int_{-1}^1p^2=O(b^2+n^{-2}),\qquad
-\int_{|x|>1}\frac{1}{1+p^2}=O(n^{-2}),\qquad
-\mathcal A_0=\int_{\mathbb R}\log(1+p^{-2})=4\log(1/b)+O(1).
+\begin{aligned}
+\int_{-1}^1 p^2 &= O(b^2+n^{-2}),\\
+\int_{|x|>1}\frac{1}{1+p^2} &= O(n^{-2}),\\
+\mathcal A_0 &= \int_{\mathbb R}\log(1+p^{-2})=4\log(1/b)+O(1).
+\end{aligned}
 ```
 
 The exterior integral of $`\log(1+p^{-2})`$ is separately $`O(n^{-2})`$. Multiply by one quadratic factor and define
