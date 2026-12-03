@@ -73,7 +73,15 @@ For full source and empty drain, elementary integration of this transmission giv
 =\frac{1}{2N}.
 ```
 
-Thus an explicit finite-chain route to nearly rectangular transmission, and its $`N^{-1}`$ Fano-factor scaling, are established precedents. The present result identifies the optimal exponent over the entire serial-chain class and evaluates a different inherited filter family. It does not introduce the use of classical filter profiles in quantum transport. The entropy-production constraints in the cited work and the contact-rate constraint here charge different physical resources.
+Thus an explicit finite-chain route to nearly rectangular transmission, and its $`N^{-1}`$ Fano-factor scaling, are established precedents. The present result identifies the optimal exponent over the entire serial-chain class and evaluates a different inherited filter family. It does not introduce the use of classical filter profiles in quantum transport. Their Eq. (2) gives $`F\ge \operatorname{csch}(\beta\Delta\mu/2)`$ at equal reservoir temperatures. At fixed physical endpoint rate, their Butterworth profile has bandwidth of order $`\Gamma/N`$, as follows from Eq. (24) with the rate convention of the [model](../science/model.md).
+
+## Finite bias comparisons
+
+Brandner and Saito also derive a bound on current rate functions from mean current and entropy production. Their equal-temperature example in Secs. 2.4 and 3 uses a narrow boxcar and a Butterworth dot chain to approach saturation. [arXiv:2507.01214](https://arxiv.org/abs/2507.01214).
+
+A. M. Timpanaro, G. Guarnieri and G. T. Landi, *Quantum thermoelectric transmission functions with minimal current fluctuations*, Physical Review B **111**, 014301 (2025), optimize Landauer current noise over arbitrary measurable transmission functions at specified currents. Their Theorems 1 and 2 characterize optimal profiles as collections of boxcars. Their variational domain allows perfect transmission on energy intervals of nonzero measure. Such a profile would have infinite reflection area, whereas a finite serial chain with fixed contacts has finite reflection area. [DOI](https://doi.org/10.1103/PhysRevB.111.014301).
+
+The [finite-bias frontier](../science/finite_bias_frontier.md) optimizes throughput over physical serial chains under a ceiling on the excess above the existing thermal floor. The upper bound combines the contact-area budget with the Fermi window. A polynomial with two additional complex reflection roots attains the joint bound while keeping the number of orbitals and the physical rates fixed.
 
 <a id="ehrlich2021"></a>
 
@@ -167,4 +175,4 @@ This is a close quantum-physics use of the same classical reflection budget. Its
 
 The scientific distinction is the combination of a universal serial-orbital converse, an exactly realizable matching family, and explicit accounting of the contact/current cost. The filter design, Landauer and counting-statistics framework, Markov inequality, and passive matching mathematics remain credited to their established sources.
 
-The bounds do not establish an exponent for arbitrary coherent networks, whose transmission numerators can depend on energy. They also do not establish the optimum at each finite size, a fixed-current advantage with bounded contact rates, or an analogous law for interacting conductors, structured reservoirs, or finite bias windows. These restrictions are part of the theorem statements, rather than consequences of the cited general uncertainty relations.
+The bounds do not establish an exponent for arbitrary coherent networks, whose transmission numerators can depend on energy. They also do not establish the optimum at each finite size, a fixed-current advantage with bounded contact rates, or an analogous law for interacting conductors or structured reservoirs. The equal-temperature finite-bias current law has its own scaling hypotheses. These restrictions are part of the theorem statements, rather than consequences of the cited general uncertainty relations.

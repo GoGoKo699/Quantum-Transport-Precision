@@ -105,7 +105,7 @@ The logarithmic throughput cost consequently enters an absolute timing-variance 
 
 ## 6. Scope of the physical conclusion
 
-The proof uses fully occupied and empty flat reservoirs, noninteracting transport, local energy-independent contacts, and a serial nearest-neighbor Hamiltonian. A finite bias window or nonzero reservoir temperature changes the current and noise weights. Interactions and dephasing change the scattering description. Parallel paths, side resonances, and structured reservoirs can remove the constant-numerator reduction underlying the size theorem.
+The proof uses fully occupied and empty flat reservoirs, noninteracting transport, local energy-independent contacts, and a serial nearest-neighbor Hamiltonian. The [finite-bias frontier](finite_bias_frontier.md) derives the current and noise weights for equal-temperature Fermi reservoirs and gives the resulting throughput law. Interactions and dephasing change the scattering description. Parallel paths, side resonances, and structured reservoirs can remove the constant-numerator reduction underlying the size theorem.
 
 These boundaries locate the result in a concrete class of coherent devices. The [related-work account](../references/RELATED_WORK.md) identifies the inherited filter, scattering, polynomial, and matching ingredients. The [verification guide](../verification/README.md) documents the finite checks supporting the implementations and normalization conventions.
 

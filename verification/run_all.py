@@ -8,6 +8,7 @@ from pathlib import Path
 import re
 
 from check_counting import run_checks as counting_checks
+from check_finite_bias import run_checks as finite_bias_checks
 from check_filters import run_checks as filter_checks
 from check_frontier import run_checks as frontier_checks
 
@@ -75,6 +76,7 @@ def main():
     filters = filter_checks()
     counts = counting_checks()
     frontier = frontier_checks()
+    finite_bias = finite_bias_checks()
     compare_committed(filters, counts)
     documents = check_documents()
     print(json.dumps({
@@ -87,6 +89,9 @@ def main():
         "frontier_quadrature_cases": len(frontier["quadrature"]),
         "frontier_physical_cases": len(frontier["physical"]),
         "frontier_maximum_absolute_discrepancy": frontier["maximum_absolute_discrepancy"],
+        "finite_bias_quadrature_cases": len(finite_bias["quadrature"]),
+        "finite_bias_physical_cases": len(finite_bias["physical"]),
+        "finite_bias_maximum_fano_discrepancy": max(row["fano_error"] for row in finite_bias["physical"]),
         "committed_observables_reproduced": True,
         "documents": documents,
         "scope": "Finite numerical and source-structure checks; not a proof or a hosted-rendering inspection.",

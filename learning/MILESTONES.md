@@ -536,20 +536,20 @@ Every dependency names an earlier milestone. The records describe conceptual und
 
 <a id="m30"></a>
 
-### M30: Synthesis of the size law and fixed-contact frontier
+### M30: From full bias to a thermal current frontier
 
 **Phase:** narrative/innovation.
 
-**Central question:** What can a finite serial chain achieve, and which limits still matter?
+**Central question:** How do finite reservoir occupations change what a finite serial chain can achieve at fixed contacts?
 
-**Understanding target:** Explain the optimal inverse-square Fano order and the optimal leading current $`\Gamma/(2\log N)`$ at that order, a 50% increase over the Legendre baseline. State the threshold on the general noise ceiling and identify the open minimum-noise prefactor. For a known current, connect $`F/J`$ to the long-time variance of the elapsed-time estimate $`K_t/J`$. Distinguish the inherited scattering, approximation, and synthesis tools from the project's results. Describe the finite calculations as checks of the construction, and identify why finite bias, general networks, interacting chains, and transient convergence require fresh analyses.
+**Understanding target:** Recover the full-bias current frontier from M29 and retain the open minimum-noise prefactor. At equal finite temperatures, derive the normalized transmission $`q=T h`$ from the signed-count formulas and isolate the Fano excess above $`\operatorname{csch}(a)`$. Explain why both the contact area and the thermal width constrain its average. Show how multiplying the shifted-root polynomial by $`1+x^2/K^2`$ tunes the physical bandwidth while preserving the inverse-square excess scale. Distinguish the asymptotic proof from the finite checks and state the jointly scaled regime in which the two bounds match.
 
 **Dependencies:** M01, M14, M18, M24, M27, M29.
 
 **Story role:** Integrates the proof branches, physical resources, and evidence.
 
-**Conceptual connection:** Connects the achievable noise and current to a measurement task while keeping the finite-size long-time limit in view.
+**Conceptual connection:** Connects finite reservoir occupations to the same current-weighted averaging and root accounting used at full bias.
 
-**Source pointers:** Local: [exact claims](../science/model.md#5-main-statements), [frontier](../science/fixed_contact_frontier.md), [calibrated elapsed-time estimate](../science/interpretation.md#5-relation-to-correlated-clocks), and [verification guide](../verification/README.md). Attribution and comparison: [related work](../references/RELATED_WORK.md).
+**Source pointers:** Local: [exact claims](../science/model.md#5-main-statements), [full-bias frontier](../science/fixed_contact_frontier.md), [finite-bias proof](../science/finite_bias_frontier.md), [Datta bridge](DATTA_BRIDGE.md#finite-bias), [calibrated elapsed-time estimate](../science/interpretation.md#5-relation-to-correlated-clocks), and [verification guide](../verification/README.md). Attribution and comparison: [related work](../references/RELATED_WORK.md).
 
 Return to the [learning overview](README.md) or the [scientific reading map](../science/README.md).
